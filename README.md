@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Kaitlyn-Gould-848
 
-<!--
-**Kaitlyn-Gould-848/Kaitlyn-Gould-848** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer who enjoys tennis
 
-Here are some ideas to get you started:
+### About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ Into anime
+- 🔭 Currently building a self-hosted dashboard
+- 🗣️ Conversational Thai
+
+### Languages
+
+- Native German, learning Catalan
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
